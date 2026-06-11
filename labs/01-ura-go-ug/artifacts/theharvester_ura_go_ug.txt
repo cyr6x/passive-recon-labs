@@ -1,0 +1,112 @@
+Read proxies.yaml from /etc/theHarvester/proxies.yaml
+*******************************************************************
+*  _   _                                            _             *
+* | |_| |__   ___    /\  /\__ _ _ ____   _____  ___| |_ ___ _ __  *
+* | __|  _ \ / _ \  / /_/ / _` | '__\ \ / / _ \/ __| __/ _ \ '__| *
+* | |_| | | |  __/ / __  / (_| | |   \ V /  __/\__ \ ||  __/ |    *
+*  \__|_| |_|\___| \/ /_/ \__,_|_|    \_/ \___||___/\__\___|_|    *
+*                                                                 *
+* theHarvester 4.10.1                                             *
+* Coded by Christian Martorella                                   *
+* Edge-Security Research                                          *
+* cmartorella@edge-security.com                                   *
+*                                                                 *
+*******************************************************************
+
+[*] Target: ura.go.ug 
+
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+	Searching results.
+[*] Searching Certspotter. 
+[*] Searching Hackertarget. 
+[*] Searching Urlscan. 
+[*] Searching Duckduckgo. 
+
+[*] ASNS found: 2
+--------------------
+AS21491
+AS37679
+
+[*] Interesting Urls found: 17
+--------------------
+http://asyworld.ura.go.ug/
+http://asyworld.ura.go.ug:8080/
+http://banktest.ura.go.ug/
+http://hclb.ura.go.ug/
+http://mail.ura.go.ug/owa/auth/logon.aspx?url=https://mail.ura.go.ug/owa/&reason=0
+http://ura.go.ug/
+http://www.ura.go.ug/
+http://www.ura.go.ug/loadecommpgscontroller/loadsentreceived?GETFILEFRMDB=GETFILEFRMDB&fileKey=67723531
+https://auth.ura.go.ug/
+https://efris.ura.go.ug/site_mobile/
+https://efristest.ura.go.ug/
+https://hclb.ura.go.ug/file-engine/api/downloadFileStream?
+https://mail.ura.go.ug/owa/auth/logon.aspx?replaceCurrent=1&url=https%3a%2f%2fmail.ura.go.ug%2fowa%2f
+https://ura.go.ug/
+https://ura.go.ug/en/
+https://ura.go.ug/en/domestic-taxes/make-a-payment/pay-for-hospital-fees/
+https://www.ura.go.ug/
+
+[*] IPs found: 7
+-------------------
+196.10.228.245
+196.10.228.246
+196.10.228.36
+196.10.228.59
+196.10.228.71
+196.10.228.75
+196.10.228.91
+
+[*] Emails found: 1
+----------------------
+services@ura.go.ug
+
+[*] No people found.
+
+[*] Hosts found: 45
+---------------------
+*.ura.go.ug
+aeoitest.ura.go.ug:196.20.228.101
+asytest.ura.go.ug:196.10.228.33
+asyworld.ura.go.ug
+asyworld.ura.go.ug:196.10.228.75
+auth.ura.go.ug
+auth.ura.go.ug:196.10.228.246
+bankpmts.ura.go.ug:196.0.41.99
+banktest.ura.go.ug
+careers.ura.go.ug:196.10.228.32
+efris.ura.go.ug
+efris.ura.go.ug:196.10.228.91
+efrismfr.ura.go.ug:196.10.228.92
+efrissup.ura.go.ug:196.10.228.93
+efristest.ura.go.ug
+efristest.ura.go.ug:196.10.228.71
+ehub.ura.go.ug:196.10.228.70
+elearning.ura.go.ug:196.10.228.84
+email.ura.go.ug:196.10.228.30
+hclb.ura.go.ug
+hclb.ura.go.ug:196.10.228.245
+help.ura.go.ug:196.10.228.52
+isupplier.ura.go.ug:196.10.228.16
+mail.ura.go.ug
+mail.ura.go.ug:196.10.228.36
+mytouchpoint.ura.go.ug:196.10.228.228
+portal.ura.go.ug:196.10.228.201
+raddex.ura.go.ug:196.0.18.167
+receiptyange.ura.go.ug:196.10.228.236
+research.ura.go.ug:196.10.228.237
+selfhelp.ura.go.ug:196.10.228.196
+services.ura.go.ug:196.10.228.64
+sip.ura.go.ug:196.10.228.66
+spamfilter.ura.go.ug:196.10.228.39
+spamfilter02.ura.go.ug:196.10.228.244
+stptest.ura.go.ug:196.10.228.216
+testpayments.ura.go.ug:196.10.228.48
+thetaxman.ura.go.ug
+thetaxman.ura.go.ug:196.10.228.215
+touchpoint.ura.go.ug:196.10.228.220
+touchpointtest.ura.go.ug:196.10.228.223
+tunnel.ura.go.ug:196.10.228.201
+uramedia.ura.go.ug:196.10.228.72
+web.ura.go.ug:196.10.228.44
+webportal.ura.go.ug:196.10.228.237
